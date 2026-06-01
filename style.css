@@ -117,23 +117,25 @@ section { margin-bottom: 48px; }
 /* ── publications ── */
 .pub {
   display: flex;
-  gap: 20px;
+  gap: 28px;
   align-items: flex-start;
-  padding: 18px 0;
+  padding: 22px 0;
   border-bottom: 1px solid var(--border);
   transition: background 0.15s;
 }
 
-.pub:last-child { border-bottom: none; }
+.pub:last-child {
+  border-bottom: none;
+}
 
 .pub-thumb {
   flex-shrink: 0;
-  width: 120px;
-  height: 85px;
-  border-radius: 6px;
+  width: 220px;
+  height: 140px;
+  border-radius: 8px;
   border: 1px solid var(--border);
   overflow: hidden;
-  background: var(--accent-light);
+  background: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -142,26 +144,31 @@ section { margin-bottom: 48px; }
 .pub-thumb img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  padding: 4px;
 }
 
-.pub-info { flex: 1; }
+.pub-info {
+  flex: 1;
+}
 
 .pub-title {
   font-family: 'Lora', serif;
-  font-size: 1rem;
+  font-size: 1.05rem;
   font-weight: 600;
   color: var(--accent);
   text-decoration: none;
-  line-height: 1.4;
+  line-height: 1.45;
 }
 
-.pub-title:hover { text-decoration: underline; }
+.pub-title:hover {
+  text-decoration: underline;
+}
 
 .pub-authors {
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   color: var(--muted);
-  margin: 3px 0;
+  margin: 5px 0;
 }
 
 .pub-authors strong {
@@ -170,10 +177,10 @@ section { margin-bottom: 48px; }
 }
 
 .pub-venue {
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   font-style: italic;
   color: #4a4a4a;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .pub-tags {
@@ -185,19 +192,37 @@ section { margin-bottom: 48px; }
 .tag {
   font-size: 0.75rem;
   font-weight: 600;
-  padding: 2px 9px;
-  border-radius: 10px;
+  padding: 3px 10px;
+  border-radius: 12px;
   background: var(--tag-bg);
   color: var(--tag-text);
   text-decoration: none;
 }
 
-.tag:hover { background: var(--accent); color: #fff; }
+.tag:hover {
+  background: var(--accent);
+  color: #fff;
+}
 
-.tag.pdf   { background: #fde8e8; color: #c0392b; }
-.tag.code  { background: #e8f4e8; color: #1e6b3a; }
-.tag.arxiv { background: #fef0e0; color: #b7570a; }
-.tag.new   { background: #fff3cd; color: #856404; }
+.tag.pdf {
+  background: #fde8e8;
+  color: #c0392b;
+}
+
+.tag.code {
+  background: #e8f4e8;
+  color: #1e6b3a;
+}
+
+.tag.arxiv {
+  background: #fef0e0;
+  color: #b7570a;
+}
+
+.tag.new {
+  background: #fff3cd;
+  color: #856404;
+}
 
 /* ── experience ── */
 .exp-item {
